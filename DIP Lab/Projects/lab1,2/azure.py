@@ -1,6 +1,8 @@
 import cv2
 import numpy as np
 
+import utils.transport
+import utils.session
 path = "D:\\2. DIP\\2. LAB\\cc.png"
 img = cv2.imread(path, 0)
 #img = img.reshape(255,255)
